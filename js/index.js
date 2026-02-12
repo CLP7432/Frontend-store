@@ -1,6 +1,7 @@
 
-funtion saludo () {
+const funcion ()  {
 
+    return "";
   
 
 }
